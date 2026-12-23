@@ -19,8 +19,8 @@ android {
         applicationId = "claptofindphone.donttouch.antitheft"
         minSdk = 23
         targetSdk = 35
-        versionCode = 10001
-        versionName = "1.0.0"
+        versionCode = 10030
+        versionName = "1.0.3"
 
         val formattedDate = SimpleDateFormat("MMM.dd.yyyy.hh.mm.ss", Locale.getDefault()).format(Date())
         setProperty("archivesBaseName", "${namespace}_V${versionName}_${formattedDate}")

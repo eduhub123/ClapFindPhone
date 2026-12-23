@@ -95,7 +95,6 @@ abstract class BaseDetectionActivity : BaseActivity<ActivityDetectionCommonBindi
         settingSound()
         checkAndShowGuide()
         addEvent()
-        setupNativeAds()
     }
 
     private fun setupNativeAds() {
@@ -285,6 +284,11 @@ abstract class BaseDetectionActivity : BaseActivity<ActivityDetectionCommonBindi
                 intOnTick = 0
             }
         }.start()
+    }
+
+    override fun onResumeAfterInter() {
+        super.onResumeAfterInter()
+        setupNativeAds()
     }
 
     override fun onResume() {
